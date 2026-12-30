@@ -1,0 +1,24 @@
+# data (never commit)
+data/
+*.zip
+*.csv
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.egg-info/
+
+# notebooks
+.ipynb_checkpoints/
+
+# tools
+mlruns/
+.DS_Store
+.vscode/
+.idea/
